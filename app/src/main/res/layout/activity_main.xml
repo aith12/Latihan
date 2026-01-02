@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="4dp"
+    android:background="#EEEEEE"
+    tools:context=".MainActivity">
+
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Hello World!"
+        android:textSize="20pt"
+        android:textColor="@android:color/white"
+        android:gravity="center"
+        android:background="#4A00B5"
+        android:padding="8dp" />
+
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:background="#4A00B5">
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Hello World!"
+            android:textSize="19sp"
+            android:textColor="@android:color/white"
+            android:gravity="center"
+            android:background="#4A00B5"
+            android:padding="8dp"
+            android:layout_margin="2dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Hello World!"
+            android:textSize="19sp"
+            android:textColor="@android:color/white"
+            android:gravity="center"
+            android:background="#4A00B5"
+            android:padding="8dp"
+            android:layout_margin="2dp" />
+
+        <TextView
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Hello World!"
+            android:textSize="19sp"
+            android:textColor="@android:color/white"
+            android:gravity="center"
+            android:background="#4A00B5"
+            android:padding="8dp"
+            android:layout_margin="2dp" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="#FFFF00"
+        android:padding="8dp"
+        android:layout_marginTop="4dp">
+
+        <TextView
+            android:layout_width="150dp"
+            android:layout_height="50dp"
+            android:layout_weight="1"
+            android:text="Hello World!"
+            android:textSize="42sp"
+            android:textColor="@android:color/white"
+            android:background="#4A00B5"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Hello World!"
+            android:textSize="42sp"
+            android:textColor="@android:color/white"
+            android:background="#4A00B5"
+            android:layout_marginBottom="5dp" />
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Hello World!"
+            android:textSize="42sp"
+            android:textColor="@android:color/white"
+            android:background="#679"
+            android:padding="5dp" />
+
+    </LinearLayout>
+
+</LinearLayout>
